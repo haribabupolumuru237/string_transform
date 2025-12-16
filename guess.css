@@ -1,0 +1,60 @@
+body{
+    background-color: burlywood;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: blue;
+    
+}
+h1{
+    margin-top: 50px;
+    font-size: 40px;
+    color: aqua;
+    text-transform: uppercase;
+    text-shadow: 12px 12px 5px blue;
+}
+.container{
+    background-color: aquamarine;
+    width: 450px;
+    padding: 25px;
+    margin: 40px auto;
+    border-radius: 30px;
+    box-shadow: 0 14px 15px red;
+}
+p{
+    color: blue;
+    font-weight: bold;
+}
+
+input{
+    width: 90%;
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 15px;
+    border: 3px solid red;
+    background-color: bisque;
+    color: blue;
+    font-size: 16px;
+}
+
+.btns{
+    margin: 30px;
+}
+button{
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+    color: blue;
+    font-size: 16px;
+    background-color:cadetblue;
+}
+#result{
+    margin-top: 20px;
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    color: blue;
+}
